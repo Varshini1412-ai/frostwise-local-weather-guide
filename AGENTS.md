@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- The app runs fully in the browser with no backend: weather figures are built-in demo data. Why: the demo must work offline and identically every time.
+- Risk scoring, place lookup and safe-window logic stay pure in `src/lib/frostguard.ts` (tested in `src/test/frostguard.test.ts`); wording and translations stay in `src/lib/frostguard-content.ts`. Why: components only render, so rules are testable.
